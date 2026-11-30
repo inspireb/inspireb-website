@@ -363,7 +363,7 @@ export const soinsPages = [
       titre: "La carte cadeau, en quelques clics",
       paragraphes: [
         `Choisissez le montant qui vous convient et réglez en ligne par carte bancaire, Apple Pay ou Google Pay, sur une page de paiement sécurisée Stripe.`,
-        `Je vous recontacte ensuite pour personnaliser la carte : son prénom, et votre mot si vous le souhaitez. Elle vous est **envoyée par e-mail sous 48 heures**, ou vous la retirez au cabinet si vous préférez.`,
+        `Au moment du paiement, vous indiquez votre nom, celui de la personne à qui vous l'offrez, et un petit mot si vous le souhaitez. Je prépare la carte à son nom : elle vous est **envoyée par e-mail sous 48 heures**, ou vous la retirez au cabinet si vous préférez.`,
         `Valable **un an** à compter de l'achat, sur le soin de son choix.`,
       ],
       bouton: "Offrir une carte cadeau",
@@ -407,7 +407,7 @@ export const soinsPages = [
     etapesTitre: "Comment l'offrir",
     etapes: [
       { titre: "Vous choisissez le montant", texte: "En ligne en quelques clics, ou par téléphone et au cabinet si vous préférez. Montant libre, ou le tarif d'un soin précis." },
-      { titre: "Vous me dites pour qui", texte: "Après votre achat, je vous recontacte pour connaître son prénom, l'occasion, et votre mot si vous en souhaitez un." },
+      { titre: "Vous me dites pour qui", texte: "En ligne, directement au moment du paiement : votre nom, le sien, et votre mot si vous en souhaitez un. Sinon, par téléphone ou au cabinet." },
       { titre: "Je prépare la carte", texte: "À son nom, avec votre mot. Envoyée par e-mail sous 48 heures, ou à retirer au cabinet." },
       { titre: "Elle r\u00e9serve quand elle veut", texte: "En ligne ou par t\u00e9l\u00e9phone, dans l'ann\u00e9e qui suit. Aucune d\u00e9marche compliqu\u00e9e." },
     ],
