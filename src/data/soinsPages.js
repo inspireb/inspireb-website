@@ -355,8 +355,25 @@ export const soinsPages = [
     heroImage: "/images/hero-apropos.webp",
     masquerAcces: true,
 
+    // Bloc "Offrir en ligne" sous le hero : lien de paiement Stripe à montant libre.
+    // Pour changer de visuel (Noël, fête des mères…), il suffit de changer l'image ici.
+    achatEnLigne: {
+      lien: "https://buy.stripe.com/9B6cN6fsS1NkelG40XcfK01",
+      eyebrow: "Offrir en ligne",
+      titre: "La carte cadeau, en quelques clics",
+      paragraphes: [
+        `Choisissez le montant qui vous convient et réglez en ligne par carte bancaire, Apple Pay ou Google Pay, sur une page de paiement sécurisée Stripe.`,
+        `Je vous recontacte ensuite pour personnaliser la carte : son prénom, et votre mot si vous le souhaitez. Elle vous est **envoyée par e-mail sous 48 heures**, ou vous la retirez au cabinet si vous préférez.`,
+        `Valable **un an** à compter de l'achat, sur le soin de son choix.`,
+      ],
+      bouton: "Offrir une carte cadeau",
+      note: "Paiement sécurisé par Stripe · Reçu envoyé par e-mail",
+      image: "/images/soins/carte-cadeau-noel.webp",
+      imageAlt: "Carte cadeau InspireB de Noël, à personnaliser : de la part de, soin ou montant, pour, valable jusqu'au",
+    },
+
     seoTitle: "Carte cadeau bien-\u00eatre & beaut\u00e9 | InspireB",
-    seoDescription: `Offrez une carte cadeau InspireB : massage, soin du visage, r\u00e9flexologie ou naturopathie. Personnalisable, valable un an, remise en main propre ou par e-mail.`,
+    seoDescription: `Offrez une carte cadeau InspireB : massage, soin du visage, réflexologie ou naturopathie. Montant libre, achat en ligne sécurisé, valable un an, envoyée par e-mail ou à retirer au cabinet.`,
 
     eyebrow: "Carte cadeau \u00b7 Valable un an",
     h1: "Offrir un moment",
@@ -370,7 +387,7 @@ export const soinsPages = [
         paragraphes: [
           `Vous choisissez soit une prestation pr\u00e9cise, soit un montant libre. Je pr\u00e9pare la carte \u00e0 votre nom et \u00e0 celui de la personne \u00e0 qui vous l'offrez, avec un mot si vous le souhaitez.`,
           `Elle est valable un an \u00e0 compter de la date d'achat. Si la personne pr\u00e9f\u00e8re finalement un autre soin que celui pr\u00e9vu, aucun probl\u00e8me : le montant reste acquis et s'ajuste.`,
-          `R\u00e9cup\u00e9ration au cabinet \u00e0 Sartilly-Baie-Bocage, ou envoi par e-mail si vous \u00eates press\u00e9e ou loin. Espèces, carte bancaire, ch\u00e8que et virement sont accept\u00e9s.`,
+          `Achat en ligne en quelques clics, ou au cabinet à Sartilly-Baie-Bocage. La carte vous est envoyée par e-mail sous 48 heures, ou vous la retirez au cabinet. En ligne : carte bancaire, Apple Pay ou Google Pay. Au cabinet : espèces, carte bancaire, chèque et virement.`,
         ],
       },
       {
@@ -389,9 +406,9 @@ export const soinsPages = [
 
     etapesTitre: "Comment l'offrir",
     etapes: [
-      { titre: "Vous me contactez", texte: "Par t\u00e9l\u00e9phone, par e-mail ou directement au cabinet. Dites-moi pour qui, et pour quelle occasion." },
-      { titre: "On choisit ensemble", texte: "Une prestation pr\u00e9cise ou un montant libre, selon ce que vous pr\u00e9f\u00e9rez." },
-      { titre: "Je pr\u00e9pare la carte", texte: "\u00c0 son nom, avec votre mot si vous en souhaitez un. Remise en main propre ou envoi par e-mail." },
+      { titre: "Vous choisissez le montant", texte: "En ligne en quelques clics, ou par téléphone et au cabinet si vous préférez. Montant libre, ou le tarif d'un soin précis." },
+      { titre: "Vous me dites pour qui", texte: "Après votre achat, je vous recontacte pour connaître son prénom, l'occasion, et votre mot si vous en souhaitez un." },
+      { titre: "Je prépare la carte", texte: "À son nom, avec votre mot. Envoyée par e-mail sous 48 heures, ou à retirer au cabinet." },
       { titre: "Elle r\u00e9serve quand elle veut", texte: "En ligne ou par t\u00e9l\u00e9phone, dans l'ann\u00e9e qui suit. Aucune d\u00e9marche compliqu\u00e9e." },
     ],
 
@@ -409,7 +426,9 @@ export const soinsPages = [
       { q: "Peut-on choisir un montant plut\u00f4t qu'un soin ?",
         r: "Oui, tout \u00e0 fait. Le montant est libre et s'utilise sur la prestation de son choix. S'il reste un solde, il est conserv\u00e9 jusqu'\u00e0 la fin de validit\u00e9." },
       { q: "Comment la recevoir rapidement ?",
-        r: "Je peux vous l'envoyer par e-mail le jour m\u00eame, pr\u00eate \u00e0 imprimer ou \u00e0 transf\u00e9rer. Contactez-moi par t\u00e9l\u00e9phone ou WhatsApp, c'est le plus rapide." },
+        r: "Achetez-la en ligne : elle vous est envoyée par e-mail sous 48 heures, prête à imprimer ou à transférer. Si c'est très urgent, appelez-moi ou écrivez-moi sur WhatsApp, je ferai au plus vite." },
+      { q: "Le paiement en ligne est-il sécurisé ?",
+        r: "Oui. Le paiement se fait sur une page sécurisée de Stripe, par carte bancaire, Apple Pay ou Google Pay. Je n'ai jamais accès à vos numéros de carte, et vous recevez un reçu par e-mail." },
       { q: "Que se passe-t-il si elle pr\u00e9f\u00e8re un autre soin ?",
         r: "Aucun souci, la carte s'ajuste. Si le nouveau soin co\u00fbte plus cher, elle compl\u00e8te la diff\u00e9rence sur place." },
     ],

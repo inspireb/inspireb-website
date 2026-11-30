@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 
-const derniereMaj = "Septembre 2026";
+const derniereMaj = "Novembre 2026";
 ---
 
 <Layout
@@ -62,10 +62,22 @@ const derniereMaj = "Septembre 2026";
           <a href="/soins/" class="text-[#5a9480] underline underline-offset-4 hover:text-[#a8cbb7] transition-colors">Soins &amp; Tarifs</a>,
           exprimés en euros. TVA non applicable, article 293 B du Code général des impôts (franchise en base de TVA).
         </p>
+        <p class="mb-3">
+          Le règlement s'effectue, au choix de la cliente :
+        </p>
+        <ul class="list-disc pl-5 space-y-1 mb-3">
+          <li>
+            <strong>en ligne</strong>, au moment de la réservation, par carte bancaire (ou Apple Pay et Google Pay selon
+            l'appareil utilisé). Le paiement est traité de manière sécurisée par la société <strong>Stripe</strong>, via le
+            système de réservation Setmore : je n'ai jamais accès aux numéros de carte ;
+          </li>
+          <li>
+            <strong>sur place</strong>, à l'issue de la prestation, par espèces, carte bancaire, virement, chèque ou carte cadeau.
+          </li>
+        </ul>
         <p>
-          Le règlement s'effectue, au choix, en ligne au moment de la réservation via le système de réservation (Setmore),
-          ou à l'issue de la prestation, sur place, par espèces, carte bancaire, virement, chèque ou carte cadeau.
-          Les cartes cadeaux sont réglées au moment de leur achat.
+          Le paiement en ligne est <strong>facultatif</strong> : aucun acompte n'est exigé pour réserver.
+          Les cartes cadeaux sont réglées au moment de leur achat (voir article 7).
         </p>
       </div>
 
@@ -79,6 +91,11 @@ const derniereMaj = "Septembre 2026";
           En cas d'annulation tardive (moins de 24 heures avant) ou de rendez-vous non honoré, <strong>aucun frais n'est
           appliqué</strong>. Je vous remercie simplement de me prévenir dès que possible : cela me permet de proposer le
           créneau à une autre personne.
+        </p>
+        <p class="mb-3">
+          <strong>Si la séance a été réglée en ligne</strong> et qu'elle est annulée, quel que soit le délai, la somme versée
+          est intégralement remboursée sur le moyen de paiement utilisé, sous 14 jours au plus tard. Si la cliente le
+          préfère, elle peut aussi être conservée pour un prochain rendez-vous.
         </p>
         <p>
           En cas d'annulations tardives ou d'absences répétées et non justifiées, je me réserve la possibilité de demander
@@ -96,11 +113,22 @@ const derniereMaj = "Septembre 2026";
 
       <div>
         <h2 class="font-jakarta font-medium text-2xl text-[#3D3D3D] mb-4">7. Cartes cadeaux</h2>
+        <p class="mb-3">
+          Les cartes cadeaux s'achètent au cabinet, par téléphone ou en ligne. L'achat en ligne se fait par carte
+          bancaire (ou Apple Pay et Google Pay selon l'appareil), pour le montant de son choix, sur une page de paiement
+          sécurisée de la société <strong>Stripe</strong>. Un reçu est envoyé automatiquement par e-mail après le paiement.
+        </p>
+        <p class="mb-3">
+          Après un achat en ligne, je contacte l'acheteuse pour personnaliser la carte (nom de la personne à qui elle est
+          offerte, message éventuel). La carte est ensuite, au choix, <strong>envoyée par e-mail au format PDF sous
+          48 heures</strong> (jours ouvrés) ou à retirer au cabinet.
+        </p>
         <p>
           Les cartes cadeaux sont valables <strong>1 an à compter de leur date d'achat</strong>. Elles s'utilisent en une
           ou plusieurs fois, jusqu'à épuisement du montant : s'il reste un solde, il est conservé jusqu'à la fin de validité.
           Si la prestation choisie coûte plus cher, la différence est réglée sur place. Les cartes cadeaux ne sont
-          ni remboursables, ni échangeables contre des espèces, et ne peuvent faire l'objet d'aucun rendu de monnaie.
+          ni remboursables (sous réserve du droit de rétractation prévu à l'article 10 pour un achat à distance),
+          ni échangeables contre des espèces, et ne peuvent faire l'objet d'aucun rendu de monnaie.
           Passé le délai de validité, la carte cadeau ne pourra plus être utilisée.
         </p>
       </div>
@@ -141,8 +169,10 @@ const derniereMaj = "Septembre 2026";
           et à une heure déterminées ne sont pas soumises au droit de rétractation de 14 jours.
         </p>
         <p>
-          Pour l'achat d'une carte cadeau à distance, la cliente dispose d'un délai de rétractation de 14 jours, sauf si la
-          carte a déjà été utilisée pendant ce délai.
+          Pour l'achat d'une carte cadeau à distance (en ligne ou par téléphone), la cliente dispose d'un délai de
+          rétractation de 14 jours à compter de l'achat, sauf si la carte a déjà été utilisée pendant ce délai. Il suffit
+          de m'en informer par e-mail ou par téléphone ; le remboursement intervient sous 14 jours, sur le moyen de paiement
+          utilisé.
         </p>
       </div>
 
