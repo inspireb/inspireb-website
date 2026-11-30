@@ -173,7 +173,7 @@ const autresPages = soinsPages.filter((p) => p.slug !== page.slug);
                 <span>{item.duree}</span>
               </p>
             </div>
-            <div class="flex items-center gap-4 flex-shrink-0">
+            <div class="flex flex-wrap items-center justify-end gap-4">
               {typeof item.prix === 'number' ? (
                 <span class="font-jakarta font-medium text-xl md:text-2xl text-[#a8cbb7] whitespace-nowrap">{item.prix} €</span>
               ) : (
@@ -182,11 +182,18 @@ const autresPages = soinsPages.filter((p) => p.slug !== page.slug);
               {/* Le bouton n'apparaît que si la formule a un lien de réservation
                   direct. Sinon (carte cadeau, Séréni'Baie…), on laisse la note
                   ou le tarif parler : pas de bouton qui mène nulle part. */}
+              {/* Carte cadeau : deux choix, acheter en ligne (Stripe) ou me contacter */}
               {item.lienAchat && (
-                <a href={item.lienAchat} target="_blank" rel="noopener"
-                   class="border border-[#a8cbb7] text-[#5a9480] px-4 py-2 rounded-full text-xs font-medium hover:bg-[#a8cbb7] hover:text-white transition-colors whitespace-nowrap">
-                  Acheter en ligne
-                </a>
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href={item.lienAchat} target="_blank" rel="noopener"
+                     class="bg-[#a8cbb7] text-white px-4 py-2 rounded-full text-xs font-medium hover:bg-[#5a9480] transition-colors whitespace-nowrap">
+                    Acheter en ligne
+                  </a>
+                  <a href="/contact/"
+                     class="border border-[#a8cbb7] text-[#5a9480] px-4 py-2 rounded-full text-xs font-medium hover:bg-[#a8cbb7] hover:text-white transition-colors whitespace-nowrap">
+                    Me contacter
+                  </a>
+                </div>
               )}
               {item.lienSetmore && (
                 <a href={item.lienSetmore}
