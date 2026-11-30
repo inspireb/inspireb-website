@@ -141,9 +141,12 @@ export const services = [
     image: "/images/soins/carte-cadeaux.webp",
     intro: `Pour faire plaisir à un proche, offrez une carte cadeau InspireB : un soin, un moment de détente, une attention qui vient du cœur. Personnalisable selon vos envies.`,
     descCourt: `Offrez un soin InspireB : un moment de détente personnalisable, une attention qui vient du cœur.`,
-    apercu: "Contactez-moi pour en savoir plus",
+    apercu: "Montant libre, achat en ligne",
+    // lienAchat : lien de paiement Stripe (montant libre). Le bouton "Acheter"
+    // s'affiche tout seul sur la page carte cadeau quand ce lien est rempli.
     items: [
-      { nom: `Carte cadeau personnalisée`, duree: "À définir ensemble", prix: "Me Contacter" },
+      { nom: `Carte cadeau personnalisée`, duree: "Valable 1 an", prix: "Montant libre", lienAchat: "https://buy.stripe.com/9B6cN6fsS1NkelG40XcfK01" },
     ],
+    note: `Pour offrir un soin précis, indiquez simplement son tarif comme montant (voir la page Soins & Tarifs), ou contactez-moi et je vous la prépare.`,
   },
 ];

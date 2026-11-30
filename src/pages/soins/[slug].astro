@@ -105,10 +105,17 @@ const autresPages = soinsPages.filter((p) => p.slug !== page.slug);
       <p class="text-base md:text-lg text-[#4A4A4A]/70 leading-relaxed max-w-xl mx-auto">{page.chapo}</p>
 
       <div class="flex flex-wrap items-center justify-center gap-3 mt-6">
-        <a href="https://inspireb.setmore.com/#services"
-           class="js-setmore bg-[#a8cbb7] text-white px-8 py-3.5 rounded-full hover:bg-[#5a9480] transition-colors text-sm tracking-wide font-medium">
-          Réserver ma séance
-        </a>
+        {page.achatEnLigne ? (
+          <a href="#offrir-en-ligne"
+             class="bg-[#a8cbb7] text-white px-8 py-3.5 rounded-full hover:bg-[#5a9480] transition-colors text-sm tracking-wide font-medium">
+            {page.achatEnLigne.bouton}
+          </a>
+        ) : (
+          <a href="https://inspireb.setmore.com/#services"
+             class="js-setmore bg-[#a8cbb7] text-white px-8 py-3.5 rounded-full hover:bg-[#5a9480] transition-colors text-sm tracking-wide font-medium">
+            Réserver ma séance
+          </a>
+        )}
         <a href="/soins/"
            class="border-2 border-[#a8cbb7] text-[#5a9480] px-8 py-3 rounded-full hover:bg-[#eaf1ec] transition-colors text-sm tracking-wide font-medium">
           Voir tous les soins
@@ -116,6 +123,37 @@ const autresPages = soinsPages.filter((p) => p.slug !== page.slug);
       </div>
     </div>
   </section>
+
+  {page.achatEnLigne && (
+  <!-- OFFRIR EN LIGNE (carte cadeau : lien de paiement Stripe) -->
+  <section id="offrir-en-ligne" class="py-16 px-6 bg-[#f6f6e9] scroll-mt-28">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <img
+        src={page.achatEnLigne.image}
+        alt={page.achatEnLigne.imageAlt}
+        width="1400" height="990"
+        class="w-full h-auto rounded-3xl shadow-lg"
+      />
+      <div>
+        <p class="text-[#a8cbb7] text-[0.65rem] sm:text-xs tracking-[0.15em] sm:tracking-[0.3em] uppercase mb-3">{page.achatEnLigne.eyebrow}</p>
+        <h2 class="font-jakarta font-medium text-3xl text-[#3D3D3D] mb-5">{page.achatEnLigne.titre}</h2>
+        {page.achatEnLigne.paragraphes.map((p) => (
+          <p class="text-sm text-[#4A4A4A]/70 leading-relaxed mb-4"
+             set:html={p.replace(/\*\*(.+?)\*\*/g, '<strong class="text-[#3D3D3D] font-medium">$1</strong>')} />
+        ))}
+        <a href={page.achatEnLigne.lien} target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 mt-2 bg-[#5a9480] text-white px-8 py-3.5 rounded-full hover:bg-[#4a7f6c] transition-colors text-sm tracking-wide font-medium">
+          <Icon name="ph:gift-fill" size={18} />
+          <span>{page.achatEnLigne.bouton}</span>
+        </a>
+        <p class="text-xs text-[#4A4A4A]/50 mt-3 flex items-center gap-1.5">
+          <Icon name="ph:lock-simple-fill" size={14} class="flex-shrink-0" />
+          <span>{page.achatEnLigne.note}</span>
+        </p>
+      </div>
+    </div>
+  </section>
+  )}
 
   <!-- TARIFS (récupérés depuis services.js) -->
   <section class="py-16 px-6 bg-white">
@@ -144,6 +182,12 @@ const autresPages = soinsPages.filter((p) => p.slug !== page.slug);
               {/* Le bouton n'apparaît que si la formule a un lien de réservation
                   direct. Sinon (carte cadeau, Séréni'Baie…), on laisse la note
                   ou le tarif parler : pas de bouton qui mène nulle part. */}
+              {item.lienAchat && (
+                <a href={item.lienAchat} target="_blank" rel="noopener"
+                   class="border border-[#a8cbb7] text-[#5a9480] px-4 py-2 rounded-full text-xs font-medium hover:bg-[#a8cbb7] hover:text-white transition-colors whitespace-nowrap">
+                  Acheter en ligne
+                </a>
+              )}
               {item.lienSetmore && (
                 <a href={item.lienSetmore}
                    class="js-setmore border border-[#a8cbb7] text-[#5a9480] px-4 py-2 rounded-full text-xs font-medium hover:bg-[#a8cbb7] hover:text-white transition-colors whitespace-nowrap">

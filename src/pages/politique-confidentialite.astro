@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 
-const derniereMaj = "Septembre 2026";
+const derniereMaj = "Novembre 2026";
 
 // -----------------------------------------------------------------------------
 //  Les traitements de données, un par carte.
@@ -65,6 +65,14 @@ const traitements = [
     duree: "Comme votre dossier client.",
   },
   {
+    titre: "Paiement en ligne",
+    donnees: "Nom, email, montant, date et statut du paiement. Les numéros de carte bancaire sont saisis directement chez Stripe : je n'y ai jamais accès.",
+    pourquoi: "Encaisser une séance réglée en ligne au moment de la réservation, ou l'achat d'une carte cadeau en ligne, et rembourser si besoin.",
+    base: "L'exécution du contrat, et mes obligations comptables.",
+    outil: "Stripe (via Setmore pour les séances, page de paiement Stripe pour les cartes cadeaux)",
+    duree: "Justificatifs de paiement : 10 ans (obligation comptable).",
+  },
+  {
     titre: "Cartes cadeaux et ateliers",
     donnees: "Nom de l'acheteuse et de la bénéficiaire, liste des participantes, retours d'atelier.",
     pourquoi: "Suivre la validité des cartes cadeaux, organiser les ateliers et les améliorer. Les retours ne sont jamais publiés sans accord.",
@@ -89,6 +97,9 @@ const prestataires = [
   { nom: "Setmore", role: "Prise de rendez-vous en ligne",
     lieu: "Société américaine.",
     garantie: "Accord de traitement des données (DPA) intégré à ses conditions d'utilisation." },
+  { nom: "Stripe (Stripe Payments Europe, Ltd.)", role: "Paiement en ligne des séances et des cartes cadeaux",
+    lieu: "Société irlandaise, rattachée au groupe américain Stripe, Inc.",
+    garantie: "Certification EU-U.S. Data Privacy Framework, et clauses contractuelles types de la Commission européenne. Stripe est certifié PCI DSS (sécurité des paiements par carte)." },
   { nom: "Tally BV", role: "Questionnaire d'accueil",
     lieu: "Société belge, données stockées en Europe.",
     garantie: "Union européenne : pas de transfert hors UE." },
