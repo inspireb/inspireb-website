@@ -120,9 +120,39 @@ import { Icon } from 'astro-icon/components';
       <h2 class="font-jakarta font-medium text-4xl md:text-5xl text-[#3D3D3D] mb-8">
         Pourquoi choisir InspireB ?
       </h2>
+      <p class="text-[#4A4A4A]/80 text-lg leading-relaxed max-w-2xl mx-auto">
+        Parce que vous n'avez pas à choisir entre prendre soin de votre peau et prendre soin de vous.
+        Chez InspireB, la beauté et le bien-être sont réunis : une seule personne, qui vous connaît
+        dans votre globalité, plutôt que des soins éparpillés.
+      </p>
+
+      <!-- Les deux savoir-faire réunis -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left mt-10">
+        <div class="bg-[#f6f6e9] rounded-2xl p-7">
+          <p class="text-[#a8cbb7] text-[0.65rem] sm:text-xs tracking-[0.15em] sm:tracking-[0.3em] uppercase mb-2">Côté extérieur</p>
+          <h3 class="font-jakarta font-medium text-2xl text-[#3D3D3D] mb-3">La beauté</h3>
+          <p class="text-sm text-[#4A4A4A]/70 leading-relaxed">
+            Soins du visage, massages et réflexologie, avec des cosmétiques choisis avec exigence
+            et des conseils pour votre routine à la maison.
+          </p>
+        </div>
+        <div class="bg-[#eaf1ec] rounded-2xl p-7">
+          <p class="text-[#a8cbb7] text-[0.65rem] sm:text-xs tracking-[0.15em] sm:tracking-[0.3em] uppercase mb-2">Côté intérieur</p>
+          <h3 class="font-jakarta font-medium text-2xl text-[#3D3D3D] mb-3">Le bien-être</h3>
+          <p class="text-sm text-[#4A4A4A]/70 leading-relaxed">
+            Les outils de la naturopathie : alimentation, plantes, sommeil, gestion du stress,
+            pour aider votre corps à retrouver son équilibre, naturellement.
+          </p>
+        </div>
+      </div>
+      <p class="text-[#5a9480] font-medium leading-relaxed max-w-2xl mx-auto mt-6">
+        Une approche globale : de la cosmétique aux moyens naturels, tout ce qui vous aide
+        à retrouver votre équilibre, à l'intérieur comme à l'extérieur.
+      </p>
+
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left mt-10">
         {[
-          { chiffre: "2 en 1", label: "Bien-être + Naturopathie dans un seul rendez-vous" },
+          { chiffre: "2 en 1", label: "Beauté + bien-être : soin esthétique et naturopathie réunis dans un même accompagnement" },
           { chiffre: "100%", label: "Personnalisé — aucun soin ne ressemble à un autre" },
           { chiffre: "0", label: "Jugement — un espace pour vous détendre en toute confiance" },
         ].map(item => (
